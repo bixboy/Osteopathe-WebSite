@@ -1,5 +1,5 @@
 import { experiences, formations } from '../data/parcours';
-import { seanceSteps } from '../data/seance';
+import { seanceSteps, seanceTechniques } from '../data/seance';
 import { site } from '../data/site';
 import { getAvis, getFaq, getSoins } from './content';
 import { getPracticalFaq } from './faq-pratique';
@@ -26,7 +26,7 @@ function essentials(siteUrl: URL): string {
     `- Praticienne : ${site.name}, ${site.profession}`,
     diploma ? `- Diplôme : ${diploma.title}, ${diploma.place}, ${diploma.period}` : '',
     legal.rppsOrAdeli ? `- N° RPPS : ${legal.rppsOrAdeli}` : '',
-    `- Adresse : ${address.building}, ${address.street}, ${address.postalCode} ${address.city}, France`,
+    `- Adresse : ${address.building}, ${address.street}, ${address.postalCode} ${address.city}, France (${address.location})`,
     `- Horaires : ${formatOpeningHours(site.openingHours).join(' ; ')}`,
     ...site.prices.map(({ label, detail, amount }) => `- Tarif : ${label}, ${formatPrice(amount)} (${detail.toLowerCase()})`),
     `- Remboursement : non remboursée par l’Assurance Maladie${site.acceptsCarteVitale ? '' : ', carte Vitale non acceptée'} ; prise en charge possible par de nombreuses mutuelles`,
@@ -87,6 +87,10 @@ export async function llmsFullTxt(siteUrl: URL): Promise<string> {
 ## Déroulé d’une séance
 
 ${seanceSteps.map(({ title, text }, index) => `${index + 1}. ${title} : ${text}`).join('\n')}
+
+## Techniques de traitement
+
+${seanceTechniques.map(({ title, text }) => `- ${title} : ${text}`).join('\n')}
 
 ## Formation
 

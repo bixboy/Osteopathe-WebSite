@@ -32,7 +32,6 @@ export const formations: ParcoursItem[] = [
 
 export const experiences: ParcoursItem[] = [
   { period: 'Depuis 2017', title: 'Cabinet', place: 'Bayeux' },
-  { period: '2015 – 2017', title: 'Cabinet', place: 'Morsang-sur-Seine' },
   { period: '2013 – 2015', title: 'Assistante en chirurgie orthopédique', place: 'Hôpital Saint-Camille, Bry-sur-Marne' },
   { period: '2013 – 2015', title: 'Assistante associée en maternité', place: 'Clinique Ambroise Paré, Bourg-la-Reine' },
   { period: '2013 – 2015', title: 'Assistante aux urgences traumatiques', place: 'Hôpital Saint-Louis, Paris' },

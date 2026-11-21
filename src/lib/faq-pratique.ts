@@ -20,7 +20,7 @@ export function getPracticalFaq(): FaqItem[] {
   const items: FaqItem[] = [
     {
       question: 'Où se trouve le cabinet ?',
-      answer: `Le cabinet se situe dans le ${address.building}, ${address.street}, ${address.postalCode} ${address.city}.`,
+      answer: `Le cabinet se situe dans le ${address.building}, ${address.street}, ${address.postalCode} ${address.city}, ${address.location}.`,
     },
     {
       question: 'Quels sont les horaires d’ouverture ?',

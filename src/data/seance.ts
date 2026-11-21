@@ -10,7 +10,38 @@ export const seanceSteps = [
   },
   {
     title: 'Le traitement',
-    text: 'Des techniques manuelles douces et adaptées, suivies de conseils pour la suite.',
+    text: 'Des techniques manuelles adaptées à chacun (crâniennes, viscérales, musculaires, myotensives, structurelles, fonctionnelles), suivies de conseils pour la suite.',
+  },
+];
+
+/**
+ * Techniques utilisées pendant le traitement, détaillées sur /osteopathie
+ * (liste : la cliente, 2026-11-21). TODO(cliente): relire les descriptions.
+ */
+export const seanceTechniques = [
+  {
+    title: 'Crâniennes',
+    text: 'Des pressions très légères sur le crâne et la face, pour relâcher les tensions de la tête, de la nuque et de la mâchoire.',
+  },
+  {
+    title: 'Viscérales',
+    text: 'Des mobilisations douces de l’abdomen et du thorax, pour redonner de la mobilité aux organes et à leurs attaches.',
+  },
+  {
+    title: 'Musculaires',
+    text: 'Étirements et relâchement des muscles et des fascias, pour détendre les zones contractées.',
+  },
+  {
+    title: 'Myotensives',
+    text: 'Vous contractez doucement un muscle contre une légère résistance, puis le relâchez : le muscle se détend et l’articulation gagne en amplitude.',
+  },
+  {
+    title: 'Structurelles',
+    text: 'Des mobilisations articulaires précises, pour redonner de la mobilité à une articulation bloquée.',
+  },
+  {
+    title: 'Fonctionnelles',
+    text: 'Des techniques indirectes et douces, qui accompagnent les tissus dans le sens de la facilité jusqu’à leur relâchement.',
   },
 ];
 
@@ -26,7 +57,7 @@ export const seanceStepsEn: typeof seanceSteps = [
   },
   {
     title: 'Treatment',
-    text: 'Gentle, tailored manual techniques, followed by advice for the days ahead.',
+    text: 'Manual techniques tailored to you (cranial, visceral, muscular, muscle energy, structural, functional), followed by advice for the days ahead.',
   },
 ];
 

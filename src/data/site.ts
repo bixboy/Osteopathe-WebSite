@@ -42,6 +42,8 @@ export const site = {
     building: 'Centre de Spécialités Médicales Saint-Quentin',
     /** Infos d'accès (source : annuaires en ligne) — TODO(cliente): à confirmer. */
     access: ['1er étage avec ascenseur', 'Parking gratuit à proximité'],
+    /** Emplacement du cabinet dans le bâtiment (source : la cliente, 2026-11-21). */
+    location: 'au 1er étage, tout au fond à gauche',
     geo: { lat: 49.2810461, lng: -0.7047485 }, // source : fiche Google Maps
   },
 

@@ -10,7 +10,7 @@ La page Doctolib : https://www.doctolib.fr/osteopathe/bayeux/fanny-gerszkourez
 | Nom | Fanny Gerszkourez | ⚠️ (orthographe à confirmer) |
 | Titre | Ostéopathe D.O. | ⚠️ |
 | Adresse | 31 bis rue Saint-Quentin, 14400 Bayeux | ✅ Doctolib |
-| Accès | 1er étage avec ascenseur, parking gratuit | ⚠️ |
+| Accès | 1er étage, tout au fond à gauche (`address.location`, ✅ cliente 21/11/2026) ; ascenseur, parking gratuit (⚠️) | ⚠️ |
 | Téléphone | — | ❌ |
 | E-mail | — | ❌ |
 | Horaires | Lun-Ven 9h-12h et 14h30-19h, fermé le samedi | ✅ validé par la cliente (31/10/2026) |
@@ -22,7 +22,7 @@ La page Doctolib : https://www.doctolib.fr/osteopathe/bayeux/fanny-gerszkourez
 | Paiement | Espèces, chèque, CB | ✅ Doctolib |
 | Langues | Français, anglais | ✅ Doctolib |
 | Formation | Voir `src/data/parcours.ts` (D.O. ISO-Paris 2015, périnatalité Ostéonat 2016, posturologie 2016, approche tissulaire 2022) | ✅ Doctolib |
-| Parcours | Voir `src/data/parcours.ts` (hôpitaux 2013-2015, Morsang-sur-Seine 2015-2017, Bayeux depuis 2017) | ✅ Doctolib |
+| Parcours | Voir `src/data/parcours.ts` (hôpitaux 2013-2015, Bayeux depuis 2017) ; Morsang-sur-Seine retiré à la demande de la cliente (21/11/2026) | ✅ Doctolib |
 | Domaines d'expertise | Enfant, cervico-crânien, sportif, prénatal, tissulaire (`site.expertises`) | ✅ Doctolib |
 | Bâtiment | Centre de Spécialités Médicales Saint-Quentin | ✅ photo de l'entrée |
 | SIRET | — | ❌ |
