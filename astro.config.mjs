@@ -5,9 +5,8 @@ import sitemap from '@astrojs/sitemap';
 /*
  * Adresse publique du site. Sur GitHub Pages, le workflow pages.yml fournit SITE_URL et BASE_PATH
  * (https://bixboy.github.io + /Osteopathe-WebSite). Sinon : domaine définitif, à la racine.
- * TODO(domaine): remplacer le domaine provisoire avant la mise en ligne sur OVH.
  */
-const site = process.env.SITE_URL || 'https://www.osteopathe-bayeux.example';
+const site = process.env.SITE_URL || 'https://www.osteobayeux.fr';
 const base = process.env.BASE_PATH || '/';
 
 export default defineConfig({

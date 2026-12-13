@@ -7,7 +7,7 @@ Légende : `[x]` fait · `[ ]` à faire · 👤 dépend de la cliente
 - [ ] 👤 Rendez-vous de lancement : remplir le questionnaire de `docs/CONTENT.md`
 - [ ] 👤 Valider l'arborescence ci-dessous
 - [ ] 👤 Devis / périmètre signé (nb de pages, rédaction incluse ou non, maintenance)
-- [ ] Choisir le nom de domaine (ex. `osteopathe-bayeux-gerszkourez.fr`) et vérifier sa disponibilité
+- [x] Choisir le nom de domaine : `osteobayeux.fr` (adresse principale `https://www.osteobayeux.fr`)
 
 Arborescence proposée :
 
@@ -59,7 +59,7 @@ Arborescence proposée :
 - [x] Horaires, paiement, langues, nouveaux patients confirmés via Doctolib → `site.ts`
 - [x] FAQ pratique générée depuis `site.ts` (adresse, horaires, paiement, langues, nouveaux patients)
 - [x] Tarifs (55 €), RPPS, carte Vitale → `site.ts`
-- [ ] 👤 Téléphone, SIRET → `site.ts`
+- [x] 👤 Téléphone, SIRET → `site.ts`
 - [x] Carte Google Maps chargée au clic (page Infos pratiques)
 - [x] Section avis Google (accueil), saisie manuelle sans API (note 5,0 ★ · 48 avis relevée le 2026-10-25)
 - [x] 9 avis complets saisis (4 affichés, 5 en `draft` pour allégations de résultat)
@@ -79,7 +79,7 @@ Arborescence proposée :
 
 ## Phase 5 – Mise en ligne
 
-- [ ] Achat du domaine (au nom de la cliente) + `site` dans `astro.config.mjs`
+- [ ] Achat du domaine (au nom de la cliente) — `site` dans `astro.config.mjs` : fait (`www.osteobayeux.fr`)
 - [x] Hébergement OVH via GitHub : Action + branche `production` (procédure : `docs/DEPLOIEMENT.md`)
 - [x] En-têtes de sécurité, redirection HTTPS, adresses propres (`public/.htaccess`)
 - [ ] 👤 Associer Git dans l'espace OVH, clé SSH sur GitHub, webhook, certificat SSL
@@ -104,7 +104,7 @@ Arborescence proposée :
 - [x] Correctif : les animations au défilement ne s'appliquaient pas en production (minification)
 - [x] Aucun débordement horizontal à 360 et 390 px sur les 11 pages ; Lighthouse mobile 99-100 partout
 - [x] Déploiement préparé : GitHub Action → branche `production`, `.htaccess` Apache, hébergeur dans les mentions légales
-- [ ] 👤 Domaine définitif dans `astro.config.mjs`, puis étapes de `docs/DEPLOIEMENT.md`
+- [ ] 👤 Étapes de `docs/DEPLOIEMENT.md` (domaine `osteobayeux.fr` déjà dans `astro.config.mjs`)
 - [ ] 👤 Téléphone de l'hébergeur (LCEN) dans `site.legal.host.phone`
 - [x] GitHub Pages : workflow `pages.yml`, liens via `link()`, adresses en dossier, prévisualisation non indexée
 - [x] SEO / IA : graphe JSON-LD relié, Service + fil d'Ariane, titres orientés recherche, robots IA, `llms.txt`, FAQ enrichie, tarif visible

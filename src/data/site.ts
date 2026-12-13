@@ -28,7 +28,7 @@ export const site = {
   profession: 'Ostéopathe D.O.',
 
   contact: {
-    phone: '', // TODO(cliente): numéro du cabinet, format "02 31 00 00 00"
+    phone: '07 82 79 91 83', // format national : phoneHref() ajoute l'indicatif +33
     email: '', // TODO(cliente): optionnel
   },
 
@@ -104,7 +104,7 @@ export const site = {
 
   // Mentions légales (obligatoires) — TODO(cliente)
   legal: {
-    siret: '',
+    siret: '814 325 627 00036',
     rppsOrAdeli: '10010121324', // n° RPPS (source : Doctolib)
     // Hébergeur (source : mentions légales d'OVHcloud) — TODO: téléphone, exigé par la LCEN, à vérifier
     host: { name: 'OVH SAS', address: '2 rue Kellermann, 59100 Roubaix, France', phone: '' },
