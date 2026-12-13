@@ -14,7 +14,7 @@ export interface ParcoursItem {
 }
 
 export const formations: ParcoursItem[] = [
-  { period: '2025', title: 'Fondamentaux des blessures en course à pied (18 h)', place: 'La Clinique du Coureur' },
+  { period: '2025', title: 'Fondamentaux des blessures en course à pied', place: 'La Clinique du Coureur' },
   { period: '2022', title: 'Niveau 1+ d’approche tissulaire', place: 'Alain Decouvelaere' },
   { period: '2022', title: 'Niveau 1 d’approche tissulaire', place: 'Pierre Tricot' },
   { period: '2016', title: 'Formation en posturologie', place: 'Institut Supérieur d’Ostéopathie Paris (ISO-Paris)' },
