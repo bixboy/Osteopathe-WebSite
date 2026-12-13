@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Assistants IA (déjà couverts ci-dessus, listés pour être explicite)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://www.osteobayeux.fr/sitemap-index.xml
+# Résumé du cabinet pour les assistants IA : https://www.osteobayeux.fr/llms.txt
