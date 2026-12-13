@@ -52,8 +52,9 @@ Le dépôt est privé → adresse SSH + clé côté OVH.
 
 Référence : https://docs.ovhcloud.com/fr/guides/web-cloud/web-hosting/git-integration-webhosting
 
-`public/.htaccess` (Apache OVH, ignoré par GitHub Pages) : page 404, HTTPS, cache long pour
-`/_astro/`, compression, en-têtes de sécurité. Les adresses en dossier (`/a-propos/`) sont servies
+`public/.htaccess` (Apache OVH, ignoré par GitHub Pages) : page 404, redirection
+`osteobayeux.fr` → `www.osteobayeux.fr`, HTTPS + HSTS, cache long pour `/_astro/`, compression,
+en-têtes de sécurité. Si le domaine change, adapter la règle www en même temps que `astro.config.mjs`. Les adresses en dossier (`/a-propos/`) sont servies
 nativement, sans réécriture.
 
 ## En cas de problème
